@@ -63,8 +63,15 @@
   html[data-lang="zh"] h3 { font-size: 14px; letter-spacing: .04em; }
 
   /* 论文条目 */
-  .paper { margin: 0 0 26px; }
+  .paper { margin: 0 0 26px; display: flow-root; }
   .paper .title { font-size: 18px; font-weight: 600; line-height: 1.45; margin: 0 0 2px; }
+  .paper .title a { color: var(--text); }
+  .paper .title a:hover { color: var(--accent); }
+  /* PDF 按钮：和“摘要”按钮并排 */
+  .paper .btn { float: left; margin-right: 8px; font-size: 14px; color: var(--accent); border: 1px solid #dcc5c5; border-radius: 4px; padding: 1px 10px; }
+  .paper .btn:hover { background: var(--soft); text-decoration: none; }
+  .paper details summary { vertical-align: top; }
+  .paper details .abstract { clear: left; }
   .paper .title-zh { font-size: 15.5px; color: var(--muted); margin: 0 0 4px; }
   .paper .meta { font-size: 15.5px; color: var(--muted); margin: 2px 0 8px; }
   details summary { display: inline-block; cursor: pointer; list-style: none; user-select: none; font-size: 14px; color: var(--accent); border: 1px solid #dcc5c5; border-radius: 4px; padding: 1px 10px; }
@@ -162,14 +169,15 @@
 
     <h3><span lang="en">Working Papers</span><span lang="zh">工作论文</span></h3>
 
-    <!-- 有 PDF 之后：把标题文字包进 <a href="文件名.pdf" target="_blank">…</a> -->
+    <!-- 论文出新版本时：把新 PDF 改成同样的文件名上传覆盖即可，网页不用改 -->
     <article class="paper">
-      <p class="title">Incentive Effects of Ratio-Based Performance Measures: Evidence from China’s Wastewater Treatment</p>
+      <p class="title"><a href="Ratio_Based_Performance_Measures.pdf" target="_blank" rel="noopener">Incentive Effects of Ratio-Based Performance Measures: Evidence from China’s Wastewater Treatment</a></p>
       <p class="title-zh" lang="zh">比率型绩效指标的激励效应：来自中国污水处理的证据</p>
       <p class="meta">
         <span lang="en">with <a href="https://www.yuhangpan.com/" target="_blank" rel="noopener">Yuhang Pan</a> (Peking University) and Haotian Yu (Georgia Institute of Technology)</span>
         <span lang="zh">合作者：<a href="https://www.yuhangpan.com/" target="_blank" rel="noopener">潘聿航</a>（北京大学）、Haotian Yu（佐治亚理工学院）</span>
       </p>
+      <a class="btn" href="Ratio_Based_Performance_Measures.pdf" target="_blank" rel="noopener">PDF</a>
       <details>
         <summary><span lang="en">Abstract</span><span lang="zh">摘要</span></summary>
         <p class="abstract" lang="en">Ratio-based performance measures can create incentives to improve measured outcomes without necessarily advancing underlying policy objectives. We examine these incentives using wastewater treatment targets under China’s 11th Five-Year Plan (2006–2010), which evaluated cities based on the ratio of treated to collected wastewater. Exploiting variation in pre-policy treatment rates relative to mandated targets, we find that cities facing greater target pressure substantially increased wastewater treatment, while those already above their targets showed no comparable response. Local governments increased treatment capacity and utilization, which directly raise the numerator, but did not expand sewer networks, which increase wastewater collection and hence the denominator. Cities with spare capacity relied on higher utilization, while those facing capacity constraints built new facilities. Despite substantial increases in wastewater treatment, we find no detectable improvements in river water quality or reductions in industrial pollution. Our findings highlight how ratio-based performance measures can redirect government effort toward improving measured performance without necessarily achieving broader policy objectives.</p>
@@ -178,12 +186,13 @@
     </article>
 
     <article class="paper">
-      <p class="title">The Target Illusion: What Distance-to-Target Designs Identify</p>
+      <p class="title"><a href="The_Target_Illusion.pdf" target="_blank" rel="noopener">The Target Illusion: What Distance-to-Target Designs Identify</a></p>
       <p class="title-zh" lang="zh">目标的幻觉：距目标差距设计识别了什么</p>
       <p class="meta">
         <span lang="en">with <a href="https://www.yuhangpan.com/" target="_blank" rel="noopener">Yuhang Pan</a> (Peking University) and Haotian Yu (Georgia Institute of Technology)</span>
         <span lang="zh">合作者：<a href="https://www.yuhangpan.com/" target="_blank" rel="noopener">潘聿航</a>（北京大学）、Haotian Yu（佐治亚理工学院）</span>
       </p>
+      <a class="btn" href="The_Target_Illusion.pdf" target="_blank" rel="noopener">PDF</a>
       <details>
         <summary><span lang="en">Abstract</span><span lang="zh">摘要</span></summary>
         <p class="abstract" lang="en">Many difference-in-differences studies measure treatment intensity by the distance between a unit’s baseline outcome and a policy target. A common target enters the dose response only through a kink; the rest is a regression on the baseline outcome, where mean reversion can mimic a policy effect. The kink also reflects curvature in the conditional mean, and a policy kink raises placebo kinks about as much, so placebo targets rarely detect it; in simulations, placebo dates do. Arbitrary targets in Chinese cities and US counties yield precise responses; placebo comparisons reproduce much of the response in four of six reanalyzed settings.</p>
